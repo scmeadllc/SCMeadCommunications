@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 export default function ImageCarousel({
   images = [],
   alt = "Project photos",
+  captions,
   intervalMs = 5000,
   height = 400,
 
@@ -113,7 +114,8 @@ export default function ImageCarousel({
     return null;
   }
 
-  const current = safeImages[index];
+  const current = safeImages[index] ?? safeImages[0];
+  const currentCaption = captions?.[current];
 
   return (
     <section className="mt-10">
@@ -134,7 +136,7 @@ export default function ImageCarousel({
             <Image
               key={current}
               src={current}
-              alt={alt}
+              alt={currentCaption || alt}
               fill
               className="object-contain"
               sizes="(max-width: 768px) 100vw, 900px"
@@ -200,6 +202,11 @@ export default function ImageCarousel({
           </div>
         )}
       </div>
+      {captions && (
+        <p className="mt-2 min-h-[1.25rem] text-center text-sm text-slate-600">
+          {currentCaption || "\u00a0"}
+        </p>
+      )}
     </section>
   );
 }

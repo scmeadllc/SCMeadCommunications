@@ -9,11 +9,22 @@ export const metadata = {
 };
 
 const structuredCablingImages = [
+  "/structured cable/commercial-network-rack.webp",
+  "/structured cable/wall-mounted-cabling-cabinet.webp",
   "/structured cable/punch block.jpg",
   "/structured cable/structured cable box.jpg",
   "/structured cable/structured cable pull.jpg",
   "/structured cable/structured cable w hat.jpg",
 ];
+
+const structuredCablingCaptions = {
+  "/structured cable/commercial-network-rack.webp": "Commercial network rack with patch panels and switches",
+  "/structured cable/wall-mounted-cabling-cabinet.webp": "Wall-mounted network cabinet and structured cabling",
+  "/structured cable/punch block.jpg": "Punch block",
+  "/structured cable/structured cable box.jpg": "Structured cabling enclosure",
+  "/structured cable/structured cable pull.jpg": "Cable installation",
+  "/structured cable/structured cable w hat.jpg": "Structured cabling in progress",
+};
 
 export default function StructuredCablingPage() {
   return (
@@ -67,6 +78,7 @@ export default function StructuredCablingPage() {
 
           <ImageCarousel
             images={structuredCablingImages}
+            captions={structuredCablingCaptions}
             alt="Structured cabling work by S. C. Mead Communications"
             intervalMs={5000}
             height={400}

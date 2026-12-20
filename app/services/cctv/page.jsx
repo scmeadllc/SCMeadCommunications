@@ -9,6 +9,8 @@ export const metadata = {
 };
 
 const cctvImages = [
+  "/cctv/commercial-camera-system.webp",
+  "/cctv/outdoor-camera-and-wireless.webp",
   "/cctv/cam row.jpg",
   "/cctv/door cam.jpg",
   "/cctv/exterior cam arm.jpg",
@@ -20,6 +22,21 @@ const cctvImages = [
   "/cctv/reg cam.jpg",
   "/cctv/wall mount pvm.jpg",
 ];
+
+const cctvCaptions = {
+  "/cctv/commercial-camera-system.webp": "Commercial camera system cabinet and monitoring display",
+  "/cctv/outdoor-camera-and-wireless.webp": "Outdoor camera and wireless equipment",
+  "/cctv/cam row.jpg": "Camera installation",
+  "/cctv/door cam.jpg": "Door camera",
+  "/cctv/exterior cam arm.jpg": "Exterior camera arm",
+  "/cctv/exterior cam mount.jpg": "Exterior camera mount",
+  "/cctv/exterior entrance cam.jpg": "Entrance camera",
+  "/cctv/monitor.jpg": "Camera monitoring display",
+  "/cctv/pos cams.jpg": "Point-of-sale cameras",
+  "/cctv/pvm.jpg": "Public view monitor",
+  "/cctv/reg cam.jpg": "Register camera",
+  "/cctv/wall mount pvm.jpg": "Wall-mounted public view monitor",
+};
 
 export default function CCTVPage() {
   return (
@@ -74,6 +91,7 @@ export default function CCTVPage() {
 
           <ImageCarousel
             images={cctvImages}
+            captions={cctvCaptions}
             alt="CCTV and camera installation by S. C. Mead Communications"
             intervalMs={5000}
             height={400}

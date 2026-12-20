@@ -9,12 +9,28 @@ export const metadata = {
 };
 
 const wifiImages = [
+  "/wifi-networking/outdoor-wireless-dish.webp",
+  "/wifi-networking/outdoor-wireless-antenna.webp",
+  "/wifi-networking/residential-rack-before.webp",
+  "/wifi-networking/residential-rack-after.webp",
   "/wifi-networking/AP Cam.jpg",
   "/wifi-networking/resi_ubiquitiAP.jpg",
   "/wifi-networking/pos systems.jpg",
   "/wifi-networking/ups longley before after.png",
   "/wifi-networking/wifi bridge&cam.jpg",
 ];
+
+const wifiCaptions = {
+  "/wifi-networking/outdoor-wireless-dish.webp": "Outdoor wireless link",
+  "/wifi-networking/outdoor-wireless-antenna.webp": "Outdoor wireless antenna",
+  "/wifi-networking/residential-rack-before.webp": "Before: existing residential network rack",
+  "/wifi-networking/residential-rack-after.webp": "After: wall-mounted rack and organized cabling",
+  "/wifi-networking/AP Cam.jpg": "Access point and camera installation",
+  "/wifi-networking/resi_ubiquitiAP.jpg": "Residential wireless access point",
+  "/wifi-networking/pos systems.jpg": "Point-of-sale network equipment",
+  "/wifi-networking/ups longley before after.png": "UPS upgrade — before and after",
+  "/wifi-networking/wifi bridge&cam.jpg": "Wireless bridge and camera",
+};
 
 export default function WifiNetworkingPage() {
   return (
@@ -64,23 +80,17 @@ export default function WifiNetworkingPage() {
             </div>
           </div>
 
-          {/* --- Uniform Image Carousel (Option 1) --- */}
-          <section className="mt-10">
-            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-              {/* fixed height container so the carousel can use "fill" */}
-              <div className="relative h-80 w-full md:h-96">
-                <ImageCarousel
-                  images={wifiImages}
-                  alt="Wi-Fi and networking projects by S. C. Mead Communications"
-                  intervalMs={5000}
-                />
-              </div>
-            </div>
+          <ImageCarousel
+            images={wifiImages}
+            captions={wifiCaptions}
+            alt="Wi-Fi and networking projects by S. C. Mead Communications"
+            intervalMs={5000}
+            height={400}
+          />
 
-            <p className="mt-3 text-xs text-slate-500">
-              Photos from Wi-Fi, POS, and small networking projects.
-            </p>
-          </section>
+          <p className="mt-3 text-xs text-slate-500">
+            Photos from Wi-Fi, POS, and small networking projects.
+          </p>
         </div>
       </main>
       <Footer />

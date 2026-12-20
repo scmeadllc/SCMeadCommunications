@@ -9,12 +9,22 @@ export const metadata = {
 };
 
 const lowVoltageImages = [
+  "/low-voltage-support/commercial-camera.webp",
+  "/low-voltage-support/camera-signal-converter.webp",
   "/low-voltage-support/kramers project.jpg",
   "/low-voltage-support/nvr.jpg",
   "/low-voltage-support/ups longley before after.png",
-  "/low-voltage-support/rack cleanup 1.png",
   "/low-voltage-support/rack cleanup 2.png",
 ];
+
+const lowVoltageCaptions = {
+  "/low-voltage-support/commercial-camera.webp": "Commercial camera installation",
+  "/low-voltage-support/camera-signal-converter.webp": "Camera signal converter installation",
+  "/low-voltage-support/kramers project.jpg": "Commercial low-voltage project",
+  "/low-voltage-support/nvr.jpg": "Network video recorder",
+  "/low-voltage-support/ups longley before after.png": "UPS upgrade — before and after",
+  "/low-voltage-support/rack cleanup 2.png": "Rack cleanup",
+};
 
 export default function LowVoltageSupportPage() {
   return (
@@ -64,6 +74,7 @@ export default function LowVoltageSupportPage() {
 
           <ImageCarousel
             images={lowVoltageImages}
+            captions={lowVoltageCaptions}
             alt="Low-voltage support work by S. C. Mead Communications"
             intervalMs={5000}
             height={400}
