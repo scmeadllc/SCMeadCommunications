@@ -53,6 +53,14 @@ export default function Footer() {
                 Contact
               </a>
             </li>
+            <li>
+  <a
+    href="https://portal.scmeadcommunications.com"
+    className="hover:text-white"
+  >
+    Employee Portal
+  </a>
+</li>
           </ul>
         </div>
 
