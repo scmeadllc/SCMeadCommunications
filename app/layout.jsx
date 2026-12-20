@@ -5,7 +5,7 @@ export const metadata = {
   description:
     "S. C. Mead Communications provides professional structured cabling, CCTV, and low voltage services across Northern Nevada.",
   icons: {
-    icon: "/FullLogo_Transparent%20%281%29.png",
+  icon: "/icon.png",
   },
 };
 
